@@ -6,5 +6,5 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-# Now run the actual app
+# Run the actual app
 from app.Home import *  # noqa

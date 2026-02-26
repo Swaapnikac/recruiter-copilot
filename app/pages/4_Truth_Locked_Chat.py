@@ -1,7 +1,7 @@
 import streamlit as st
 from openai import OpenAI
 
-from core.config import load_config
+from app.core.config import load_config
 from app.core.pinecone_client import PineconeStore
 from app.core.tool_router import ToolRouter
 from app.core.state import ensure_chat_bucket
