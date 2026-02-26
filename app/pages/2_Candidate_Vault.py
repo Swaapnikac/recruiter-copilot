@@ -1,7 +1,7 @@
 import streamlit as st
 from openai import OpenAI
 
-from app.core.config import load_config
+from core.config import load_config
 from app.core.state import Candidate
 from app.core.pinecone_client import PineconeStore
 from app.core.utils import new_id, extract_candidate_name_from_text, apply_minimal_css

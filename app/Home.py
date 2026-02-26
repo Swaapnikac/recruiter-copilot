@@ -1,8 +1,8 @@
 import streamlit as st
-from app.core.config import load_config
-from app.core.state import AppState
-from app.core.utils import apply_minimal_css
-from app.core.auth import maybe_basic_auth_gate
+from core.config import load_config
+from core.state import AppState
+from core.utils import apply_minimal_css
+from core.auth import maybe_basic_auth_gate
 
 st.set_page_config(page_title="Recruiter Copilot", layout="wide")
 

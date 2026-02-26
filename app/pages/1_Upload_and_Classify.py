@@ -1,7 +1,7 @@
 import streamlit as st
 from openai import OpenAI
 
-from app.core.config import load_config
+from core.config import load_config
 from app.core.state import UploadedDoc, ClassifiedDoc
 from app.core.parser import extract_text
 from app.core.resume_classifier import classify_document
